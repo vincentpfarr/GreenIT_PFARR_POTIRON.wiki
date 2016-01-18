@@ -23,7 +23,6 @@ A l’aide d’un câble USB composé d'une résistance de shunt relié sur les 
 Résultats : Mesures faussées car la résistance de shunt était abimée. 
 
 
-
 Méthode 2 : 
 
 Comme la méthode 1, il est possible de relier un Arduino et un Raspberry pour que l'arduino calcule la consommation en temps réel du raspberry. Avec la loi U=RI, nous avons pu créer un bout de code exécuté par l'arduino pour calculer. Le code est noté dans le dépôt : "arduino.c". 
@@ -34,11 +33,14 @@ Résultats : L'arduino donnait des valeurs faussées car la résistance de shunt
 
 Méthode 3 : 
 Nous pouvons utiliser un testeur de port USB, et récupérer la puissance toutes les secondes afin de tracer une courbe de consommation. Ce type de matériel coûte de 6 à 8€. 
+
+![](http://img15.hostingpics.net/pics/426357testeur.png)
 Source : http://www.framboise314.fr/jai-teste-pour-vous-un-testeur-de-port-usb/
 
 S’en procurer : http://www.ebay.fr/itm/0-3A-OLED-USB-Charger-Capacity-power-Current-Voltage-Detector-Tester-Meter-Case-/281430306088?hash=item41868dad28:g:~oQAAOSwpDdVZH-F
 
-Méthode 3 : 
+
+Méthode 4 : 
 A l'aide d'un générateur de tension, nous alimentons le raspberry et voyons la puissance consommée en temps réel. Nous pouvons donc ainsi optimiser le rasperry et relever la consommation. 
 
 
