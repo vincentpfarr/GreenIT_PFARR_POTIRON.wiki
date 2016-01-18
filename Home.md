@@ -15,9 +15,24 @@ Ce rapport sera une preuve de l’amélioration de notre impact environnemental.
 Le but est de pouvoir analyser la consommation en temps réel du raspberry, pour ensuite effectuer des tests d'optimisation. Plusieurs méthodes de mesure sont possibles
 
 Méthode 1 : 
-Il est possible, à l’aide d’un câble USB OTG, de prendre la mesure du courant circulant dans le câble à l’aide d’un ampèremètre branché en série, puis un voltmètre branché en dérivation sur la résistance de shunt.
+A l’aide d’un câble USB composé d'une résistance de shunt relié sur les GPIO sur raspberry, nous alimentons le raspberry puis calculons l'intensité courant circulant dans le câble à l’aide d’un ampèremètre, puis un voltmètre branché en dérivation sur la résistance de shunt afin d'analyser la tension. Le but final étant d'obtenir la puissance en Watt, en effectuant la formule P=UI.
+
+![](http://img15.hostingpics.net/pics/727959resistanceshunt.png)
+
+
+Résultats : Mesures faussées car la résistance de shunt était abimée. 
+
+
 
 Méthode 2 : 
+
+Comme la méthode 1, il est possible de relier un Arduino et un Raspberry pour que l'arduino calcule seul la consommation en temps réel du raspberry. Avec la loi U=RI, nous avons pu créer un bout de code exécuté par l'arduino pour calculer. Le code est noté dans le dépôt : "puissance.c"
+
+![](http://img15.hostingpics.net/pics/550108arduino.png)
+
+Résultats : L'arduino donnait des valeurs faussées car la résistance de shunt était abimée. 
+
+Méthode 3 : 
 Nous pouvons utiliser un testeur de port USB, et récupérer la puissance toutes les secondes afin de tracer une courbe de consommation. Ce type de matériel coûte de 6 à 8€. 
 Source : http://www.framboise314.fr/jai-teste-pour-vous-un-testeur-de-port-usb/
 
