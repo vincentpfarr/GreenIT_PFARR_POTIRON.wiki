@@ -1,7 +1,8 @@
 Welcome to the GreenIT_PFARR_POTIRON wiki!
 
 1] Introduction
-       Dans le cadre de l’amélioration de la consommation énergétique de notre entreprise ainsi que de l’impact écologique dans le monde, il est nécessaire d’analyser les consommations de nos différents outils électriques.
+
+Dans le cadre de l’amélioration de la consommation énergétique de notre entreprise ainsi que de l’impact écologique dans le monde, il est nécessaire d’analyser les consommations de nos différents outils électriques.
 Ce projet aura pour but de donner un aperçu des consommations énergétiques de notre cluster de serveurs Web, hébergés sur Raspberry PI. Notre ambition finale est de réduire leurs consommations énergétiques.
 Nous travaillons en groupe de deux personnes du service informatique. 
 POTIRON Baptiste
@@ -10,6 +11,7 @@ Ce rapport sera une preuve de l’amélioration de notre impact environnemental.
 
 
 2] Récupération de la puissance consommée en temps réel
+
 Le but est de pouvoir analyser la consommation en temps réel du raspberry, pour ensuite effectuer des tests d'optimisation. Plusieurs méthodes de mesure sont possibles
 
 Méthode 1 : 
