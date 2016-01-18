@@ -41,7 +41,7 @@ Plusieurs de ces paramètres sont à inclure dans le fichier config.txt du raspb
 
 Pour les tests, le raspberry sera alimenté par un générateur de tension nous donnant la puissance consommée, puis, à l'aide d'un adaptateur serie/USB, nous nous connecterons au raspberry. 
 
-![](https://drive.google.com/open?id=0Bx4u_NpgucHTcHhhdDg4SEdSdVFnVi1Oemt4ckxkYU9UYkNB)
+![](http://hpics.li/a241b66)
 
  
 
