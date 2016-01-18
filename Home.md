@@ -26,7 +26,7 @@ Résultats : Mesures faussées car la résistance de shunt était abimée.
 
 Méthode 2 : 
 
-Comme la méthode 1, il est possible de relier un Arduino et un Raspberry pour que l'arduino calcule seul la consommation en temps réel du raspberry. Avec la loi U=RI, nous avons pu créer un bout de code exécuté par l'arduino pour calculer. Le code est noté dans le dépôt : "puissance.c"
+Comme la méthode 1, il est possible de relier un Arduino et un Raspberry pour que l'arduino calcule la consommation en temps réel du raspberry. Avec la loi U=RI, nous avons pu créer un bout de code exécuté par l'arduino pour calculer. Le code est noté dans le dépôt : "arduino.c". 
 
 ![](http://img15.hostingpics.net/pics/550108arduino.png)
 
