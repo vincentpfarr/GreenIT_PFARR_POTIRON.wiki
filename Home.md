@@ -9,7 +9,8 @@ Nous travaillons en groupe de deux personnes du service informatique.
 POTIRON Baptiste
 PFARR Vincent
 Ce rapport sera une preuve de l’amélioration de notre impact environnemental.
- 
+
+
 2] Récupération de la puissance consommée en temps réel
 Le but est de pouvoir analyser la consommation en temps réel du raspberry, pour ensuite effectuer des tests d'optimisation. Plusieurs méthodes de mesure sont possibles
 
