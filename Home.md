@@ -1,4 +1,4 @@
-![](http://img15.hostingpics.net/pics/57725820160118140436.jpg)Welcome to the GreenIT_PFARR_POTIRON wiki!
+Welcome to the GreenIT_PFARR_POTIRON wiki!
 
 Pour réduire la consommation du port Ethernet, nous allons nous connecter au raspberry en Serie, via les GPIO du rasp.
 
@@ -39,8 +39,12 @@ Pour optimiser la consommation du raspberry, plusieurs options sont possibles :
 
 Plusieurs de ces paramètres sont à inclure dans le fichier config.txt du raspberry. 
 
-Pour les tests, le raspberry sera alimenté par un générateur de tension nous donnant la puissance consommée, puis, à l'aide d'un adaptateur serie/USB, nous nous connecterons au raspberry. 
+Pour les tests, le raspberry sera alimenté par un générateur de tension nous donnant la puissance consommée, puis, à l'aide d'un adaptateur serie/USB, nous nous connecterons au raspberry via les GPIO. A l'aide du logiciel putty (115200bauds), il est possible de se connecter.
 
+/!\ L'adaptateur USB/Serie devra être connecté à la masse. 
+
+Schéma du montage
+![](http://img15.hostingpics.net/pics/57725820160118140436.jpg)
 
  
 
