@@ -1,7 +1,4 @@
 Welcome to the GreenIT_PFARR_POTIRON wiki!
-
-Pour réduire la consommation du port Ethernet, nous allons nous connecter au raspberry en Serie, via les GPIO du rasp.
-
 1] Introduction
        Dans le cadre de l’amélioration de la consommation énergétique de notre entreprise ainsi que de l’impact écologique dans le monde, il est nécessaire d’analyser les consommations de nos différents outils électriques.
 Ce projet aura pour but de donner un aperçu des consommations énergétiques de notre cluster de serveurs Web, hébergés sur Raspberry PI. Notre ambition finale est de réduire leurs consommations énergétiques.
