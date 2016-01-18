@@ -15,8 +15,8 @@ Ce rapport sera une preuve de l’amélioration de notre impact environnemental.
 Le but est de pouvoir analyser la consommation en temps réel du raspberry, pour ensuite effectuer des tests d'optimisation. Plusieurs méthodes de mesure sont possibles
 
 Méthode 1 : 
-Il est possible, à l’aide d’un câble USB OTG, de prendre la mesure du courant circulant dans le câble à l’aide d’un ampèremètre branché en série, puis un voltmètre branché en dérivation sur la résistance de shunt.  
- 
+Il est possible, à l’aide d’un câble USB OTG, de prendre la mesure du courant circulant dans le câble à l’aide d’un ampèremètre branché en série, puis un voltmètre branché en dérivation sur la résistance de shunt.
+
 Méthode 2 : 
 Nous pouvons utiliser un testeur de port USB, et récupérer la puissance toutes les secondes afin de tracer une courbe de consommation. Ce type de matériel coûte de 6 à 8€. 
 Source : http://www.framboise314.fr/jai-teste-pour-vous-un-testeur-de-port-usb/
