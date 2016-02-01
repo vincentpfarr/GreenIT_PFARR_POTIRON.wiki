@@ -64,6 +64,15 @@ Pour les tests, le raspberry sera alimenté par un générateur de tension nous 
 Schéma du montage
 ![](http://img15.hostingpics.net/pics/57725820160118140436.jpg)
 
+
+Instruction pour les tests : 
+- Débrancher les câbles RJ45 et HDMI
+- Brancher la Clé USB
+- Se connecter en série sur le Raspberry (115200 bauds)
+- Déposer les fichiers de tests dans le dossier /home/test
+- Retirer la clé USB
+- Lancer les jeux de test
+
  
 
  
