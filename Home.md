@@ -35,6 +35,7 @@ Méthode 3 :
 Nous pouvons utiliser un testeur de port USB, et récupérer la puissance toutes les secondes afin de tracer une courbe de consommation. Ce type de matériel coûte de 6 à 8€. 
 
 ![](http://img15.hostingpics.net/pics/426357testeur.png)
+
 Source : http://www.framboise314.fr/jai-teste-pour-vous-un-testeur-de-port-usb/
 
 S’en procurer : http://www.ebay.fr/itm/0-3A-OLED-USB-Charger-Capacity-power-Current-Voltage-Detector-Tester-Meter-Case-/281430306088?hash=item41868dad28:g:~oQAAOSwpDdVZH-F
