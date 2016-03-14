@@ -58,11 +58,11 @@ Pour optimiser la consommation du raspberry, plusieurs options sont possibles :
 
 Plusieurs de ces paramètres sont à inclure dans le fichier config.txt du raspberry. 
 
-force_turbo=0	
-arm_freq_min=200	
-core_freq_min=100	
-sdram_freq_min=100	
-over_voltage_min=0	
+`force_turbo=0	`
+`arm_freq_min=200	`
+`core_freq_min=100	`
+`sdram_freq_min=100	`
+`over_voltage_min=0	`
 
 Pour les tests, le raspberry sera alimenté par un générateur de tension nous donnant la puissance consommée, puis, à l'aide d'un adaptateur serie/USB, nous nous connecterons au raspberry via les GPIO. A l'aide du logiciel putty (115200bauds), il est possible de se connecter.
 
