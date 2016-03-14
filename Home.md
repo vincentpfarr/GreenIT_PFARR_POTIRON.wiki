@@ -70,7 +70,7 @@ Rappel schéma electronique :
 
 ![](http://www.jameco.com/Jameco/workshop/circuitnotes/raspberry_pi_circuit_note_fig2a.jpg)
 
-/!\ L'adaptateur USB/Serie devra être connecté à la masse. 
+/!\ L'adaptateur USB/Serie devra être connecté à la masse. Connecter sur la pin 8 le file blanc et sur la pin 10 le file vert.
 
 Schéma du montage
 ![](http://img15.hostingpics.net/pics/57725820160118140436.jpg)
